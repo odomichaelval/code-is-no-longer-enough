@@ -1,8 +1,7 @@
 # Africa's Technology Talent Gap: Why Teaching People to Code Is No Longer Enough
 
-**Author:** Odo Michael Chukwuemeka (Michael Odo)  
-**Date:** December 2026  
-**GitHub:** [odomichaelval](https://github.com/odomichaelval)
+**Author:** Michael Odo
+
 
 ## Overview
 
